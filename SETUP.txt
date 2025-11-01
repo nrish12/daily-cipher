@@ -1,0 +1,30 @@
+DAILY CIPHER - Quick Setup
+==========================
+
+STEP 1: Copy .env.example to .env
+   Copy-Item .env.example .env
+
+STEP 2: Edit .env and add your OpenAI API key
+   Open .env in any text editor
+   Replace "your_openai_api_key_here" with your actual API key
+
+STEP 3: Install dependencies
+   npm install
+
+STEP 4: Start the server
+   npm start
+
+STEP 5: Open your browser
+   Go to: http://localhost:3000
+
+That's it! The game is now running.
+
+NOTES:
+- If you don't have an OpenAI API key, the game will use fallback mysteries
+- The mystery changes daily at midnight
+- To force a new mystery: POST to http://localhost:3000/api/admin/regenerate
+
+TROUBLESHOOTING:
+- If port 3000 is busy, change PORT in .env
+- Make sure Node.js is installed (node --version)
+- Check console for any error messages

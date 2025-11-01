@@ -1,0 +1,76 @@
+{
+  "user_ueipgana21761945081304": {
+    "id": "user_ueipgana21761945081304",
+    "totalGames": 5,
+    "totalSolves": 5,
+    "totalHints": 1,
+    "solveStreak": 0,
+    "longestStreak": 0,
+    "lastPlayed": "2025-11-01T21:28:27.005Z",
+    "badges": [
+      {
+        "id": "first_solve",
+        "name": "First Blood",
+        "description": "Solved your first mystery",
+        "icon": "🎯",
+        "earnedAt": "2025-10-31T21:26:01.581Z"
+      },
+      {
+        "id": "speed_demon",
+        "name": "Speed Demon",
+        "description": "Solved in under 30 seconds",
+        "icon": "⚡",
+        "earnedAt": "2025-11-01T21:07:31.752Z"
+      }
+    ],
+    "cognitiveProfile": {
+      "historicalClues": 3,
+      "culturalClues": 0,
+      "geographicalClues": 2,
+      "technicalClues": 0,
+      "abstractClues": 0
+    },
+    "solveHistory": [
+      {
+        "date": "2025-11-01",
+        "cluesUsed": 5,
+        "timeTaken": 79138,
+        "score": 500
+      },
+      {
+        "date": "2025-11-01",
+        "cluesUsed": 5,
+        "timeTaken": 16316,
+        "score": 500
+      },
+      {
+        "date": "2025-11-01",
+        "cluesUsed": 3,
+        "timeTaken": 15749,
+        "score": 750
+      },
+      {
+        "date": "2025-10-31",
+        "cluesUsed": 8,
+        "timeTaken": 195469,
+        "score": 125
+      },
+      {
+        "date": "2025-10-31",
+        "cluesUsed": 7,
+        "timeTaken": 85800,
+        "score": 250
+      }
+    ],
+    "averageCluesUsed": "5.6",
+    "fastestSolve": {
+      "timeTaken": 15749,
+      "cluesUsed": 3,
+      "date": "2025-11-01"
+    },
+    "achievements": [
+      "first_solve",
+      "speed_demon"
+    ]
+  }
+}

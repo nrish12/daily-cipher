@@ -1,0 +1,26 @@
+{
+  "date": "2025-11-01",
+  "totalAttempts": 1,
+  "totalSolved": 1,
+  "activePlayers": 1,
+  "solvesByClueCount": {
+    "5": 1
+  },
+  "cluePaths": {
+    "0,1,2,3,4": 1
+  },
+  "recentSolves": [
+    {
+      "cluesUsed": 5,
+      "timeTaken": 79138,
+      "timestamp": 1762032507004,
+      "userId": "user_uei"
+    }
+  ],
+  "averageSolveTime": 79138,
+  "fastestSolve": {
+    "cluesUsed": 5,
+    "timeTaken": 79138,
+    "timestamp": 1762032507004
+  }
+}
